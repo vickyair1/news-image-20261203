@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""news-image-20261203 (v3): copy the front page (entry.png, drawn in
-code by draw_v3.py) to /output/entry.png. Python 3.13, stdlib only.
+"""news-image-20261203 (v4): copy the front page (entry.png, drawn in
+code by draw_v4.py) to /output/entry.png. Python 3.13, stdlib only.
 Local run: MAKEFUN_OUTPUT_DIR=out python3 main.py"""
 import os, shutil, struct, sys
 from pathlib import Path
